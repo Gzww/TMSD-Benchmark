@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmsd-hydro-ibr-reproducibility"
+version = "1.0.0"
+description = "Open benchmark and reproducibility capsule for hybrid GFL/GFM hydro-renewable trajectory-manifold security and deliverability (TMSD)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+keywords = [
+  "power-systems",
+  "frequency-stability",
+  "water-hammer",
+  "grid-forming-converters",
+  "generalized-short-circuit-ratio",
+  "unit-commitment",
+  "battery-degradation",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "andes>=1.9",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

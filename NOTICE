@@ -1,0 +1,12 @@
+OPEN BENCHMARK PROVENANCE NOTICE
+================================
+
+Repository: TMSD Open Benchmark & Reproducibility Capsule
+
+Third-Party Public Data and Simulation Engines:
+  - GridMod/RTS-GMLC: 73-bus Reliability Test System of the Grid Modernization
+    Laboratory Consortium (open U.S. DOE/NREL transmission topology and profiles).
+  - CURENT/andes: Open-source Python hybrid symbolic-numeric power-system DAE
+    simulation engine used for 73-bus multi-machine and converter verification.
+  - UNSW-CEEM/NEMOSIS & AEMO Public NEMWeb: Public Australian National
+    Electricity Market TAS1, SA1, and Mainland 4-second/5-minute telemetry summaries.

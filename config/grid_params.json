@@ -1,0 +1,46 @@
+{
+  "benchmark_name": "RTS-GMLC-73Bus-Hybrid-Hydro-IBR",
+  "f0_hz": 50.0,
+  "s_base_mw": 300.0,
+  "rts_total_base_mw": 3000.0,
+  "df_max_hz": 0.50,
+  "rocof_max_hz_s": 1.00,
+  "gscr_crit": 1.45,
+  "gfm_default_share": 0.30,
+  "gfl_default_share": 0.70,
+  "hydro": {
+    "n_total_fleet": 19,
+    "rts_n_hydro_units": 19,
+    "cap_max_pu": 0.55,
+    "h_base_ibr_s": 1.25,
+    "h_hydro_full_s": 3.80,
+    "d_load_pu": 1.35,
+    "r_gov": 0.04,
+    "t_g_s": 0.35,
+    "dg_max_pu_s": 0.16,
+    "tw_rated_default_s": 2.0,
+    "a_t": 1.12,
+    "q_nl_pu": 0.06,
+    "xd_prime_pu": 0.28
+  },
+  "ibr": {
+    "tau_sust_up_s": 0.25,
+    "tau_pitch_down_s": 8.5,
+    "tau_washout_s": 3.0,
+    "k_sust_up_pu": 15.0,
+    "k_sust_down_pu": 24.0,
+    "p_sust_down_cap_pu": 0.12,
+    "k_wash_up_pu": 20.0,
+    "p_wash_cap_pu": 0.090,
+    "p_rec_draw_pu": 0.056,
+    "x_gfm_vsg_pu": 0.22
+  },
+  "bess": {
+    "k_droop_pu": 18.0,
+    "p_charge_max_pu": 0.13,
+    "p_discharge_max_pu": 0.050,
+    "soc_cv_cutoff": 0.9835,
+    "soc_min_cutoff": 0.05,
+    "tau_bess_s": 0.12
+  }
+}

@@ -1,0 +1,15 @@
+Academic Reproducibility and Benchmark Integrity License
+
+Copyright (c) 2026 TMSD Contributors. All rights reserved.
+
+Terms and Conditions for Academic Reproducibility and Reuse:
+1. Permission is hereby granted, free of charge, to researchers, reviewers,
+   and academic institutions to download, inspect, execute, and modify this
+   software and its bundled open-benchmark capsule for non-commercial academic
+   research, verification, and educational benchmarking.
+2. BENCHMARK INTEGRITY LOCK: Any redistribution or derivative benchmark study
+   must retain this LICENSE file, NOTICE, and CAPSULE_LOCK.json intact and
+   preserve the locked open-benchmark parameter configurations under config/.
+3. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.

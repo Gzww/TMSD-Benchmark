@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.1",
+  "lock_type": "SHA256-Benchmark-Integrity-Lock",
+  "framework_acronym": "TMSD",
+  "capsule_sha256": "5c60abe1c8cfaed569a25491b1f984d93162e3e64b654a2388f15e67791e6c64",
+  "protected_files": {
+    "LICENSE": "6bd330eb85adf5c3aa867382fdbeb4bcca09643ab3f1eff5508cd18c8d7df479",
+    "NOTICE": "d8e7d7b7d1d468bde4ee80b72f0d70d93312f9e2cd8ed97e052d725523c9d919",
+    "config/grid_params.json": "eb41ca954111f75767587ac1035fec4d9a68345f66cdd12b2f4d60275662ab68",
+    "config/station_capability_link.json": "a456907c9ad23e0380c68b04897c003aca160d8acf7a9c1ca56d015a273c15ac",
+    "data/tmsd_benchmark_data.tar.gz": "0af80f4f9f8fd6c5f6a20ed2c205252e2f75577baa6429ba02393f4187d3552f"
+  }
+}

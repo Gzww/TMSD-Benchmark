@@ -1,0 +1,62 @@
+{
+  "provenance": {
+    "description": "Decoupled station-level PV and PMSG sustained headroom (MW) and fast-impulse (MW*s) capability curves",
+    "station_rating_mva": 100.0,
+    "scr_averaging_range": [
+      1.1,
+      2.85
+    ]
+  },
+  "deload_ratio_knots": [
+    0.0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25
+  ],
+  "sustained_mw_per_100mva": [
+    0.0,
+    2.5,
+    5.0,
+    7.5,
+    10.0,
+    12.5,
+    15.0,
+    17.5,
+    20.0,
+    22.5,
+    25.0
+  ],
+  "pv_fast_impulse_mws_per_100mva": [
+    0.0409,
+    1.3412,
+    5.2027,
+    9.4809,
+    14.0501,
+    18.8497,
+    23.9996,
+    29.5961,
+    35.6505,
+    42.0545,
+    48.2906
+  ],
+  "pmsg_fast_impulse_mws_per_100mva": [
+    13.4751,
+    18.8953,
+    25.6583,
+    33.3877,
+    42.7569,
+    54.9313,
+    65.7959,
+    74.7365,
+    84.3058,
+    93.226,
+    97.5328
+  ]
+}
